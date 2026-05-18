@@ -8,6 +8,7 @@ RUN sudo apt update \
     && sudo systemctl enable postgresql
 
 RUN { echo "Welcome to iximiuz Labs' PostgreSQL 18 Playground! 🚀\n"; \
+      echo "Run \`sudo -u postgres psql\` to connect to the PostgreSQL server\n"; \
       echo "This is also a Ubuntu Playground! Details below!\n"; \
       cat $HOME/.welcome; \
     } > $HOME/.new_welcome && mv $HOME/.new_welcome $HOME/.welcome
